@@ -6,5 +6,4 @@ redirect_from:
   - /about/
   - /about.html
 ---
- I am a Mechanical Engineering undergraduate at [Indian Institute of Technology Guwahati](https://iitg.ac.in) with a Minor in Electronics and Communication, curious about how machines sense, decide, and act. I explore robotics and mechatronics through study and simulation, seeking to understand how concepts can translate into functional systems.
-
+ I’m a final-year Mechanical Engineering student at [IIT Guwahati](https://iitg.ac.in), with a minor in Electronics and Communication Engineering. I work on robotics, with a particular interest in autonomous systems and robot software.
