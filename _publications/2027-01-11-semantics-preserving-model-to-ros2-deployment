@@ -1,7 +1,7 @@
 ---
 title: "Semantics-Preserving Model-to-ROS2 Deployment of Formally Verified Cooperative Robot Systems"
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publication/2027-01-11-semantics-preserving-model-to-ros2-deployment/
 excerpt: "A semantics-preserving CSP-to-ROS 2 deployment approach using a Non-Blocking Stop-and-Wait ARQ protocol to ensure reliable synchronization in cooperative robotic systems, validated on physical robots."
 date: 2027-01-11
