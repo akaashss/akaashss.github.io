@@ -4,8 +4,8 @@ collection: publications
 category: manuscripts
 permalink: /publication/2027-01-01-semantics-preserving-model-to-ros2-deployment
 excerpt: "A semantics-preserving CSP-to-ROS 2 deployment approach using a Non-Blocking Stop-and-Wait ARQ protocol to ensure reliable synchronization in cooperative robotic systems, validated on physical robots."
-date: 2027-01-01
-venue: 'IEEE/SICE International Symposium on System Integration (SII), 2027 (Accepted)'
+date: 2027-01-15
+venue: 'IEEE/SICE International Symposium on System Integration (SII), (Accepted)'
 authors: "Akaash Sivakumar Sangeetha, Nobuhiko Miyamoto and Noriaki Ando"
 links: false
 share: false
