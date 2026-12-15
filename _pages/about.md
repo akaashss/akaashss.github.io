@@ -13,7 +13,7 @@ I’m a final-year Mechanical Engineering student at [IIT Guwahati](https://iitg
 **Robotics Intern · [Intelligent Systems Research Institute (ISRI), AIST](https://www.isri.aist.go.jp/en/)**  
 *May – July 2026 · Tsukuba, Japan*
 
-Worked under [Dr. Noriaki Ando](https://n-ando.github.io/en/) on deploying formally verified cooperative robot systems to ROS 2. Developed a reliable communication wrapper bridging synchronous CSP communication with ROS 2's asynchronous messaging.
+Worked under Dr. Noriaki Ando on deploying formally verified cooperative robot systems to ROS 2. Developed a reliable communication wrapper bridging synchronous CSP communication with ROS 2's asynchronous messaging.
 
 **Vice Captain · [IITG Racing](https://www.linkedin.com/company/iitgracing/)**  
 *April 2025 – April 2026*
