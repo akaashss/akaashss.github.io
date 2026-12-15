@@ -8,14 +8,6 @@ redirect_from:
 ---
 I’m a final-year Mechanical Engineering student at [IIT Guwahati](https://iitg.ac.in), with a minor in Electronics and Communication Engineering. I work on robotics, with a particular interest in autonomous systems and robot software.
 
-### Experience
+Previously, as a research intern at the [Intelligent Systems Research Institute (ISRI), AIST](https://www.isri.aist.go.jp/en/) in Tsukuba, Japan, I worked under Dr. Noriaki Ando on deploying formally verified cooperative robot systems in ROS 2. I built a communication layer to preserve synchronous CSP semantics over asynchronous messaging.
 
-**Robotics Intern** · [Intelligent Systems Research Institute (ISRI), AIST](https://www.isri.aist.go.jp/en/)  
-*May – July 2026 · Tsukuba, Japan*
-
-Worked under Dr. Noriaki Ando on deploying formally verified cooperative robot systems to ROS 2. Developed a reliable communication wrapper bridging synchronous CSP communication with ROS 2's asynchronous messaging.
-
-**Vice Captain** · [IITG Racing](https://www.linkedin.com/company/iitgracing/)  
-*April 2025 – April 2026*
-
-Contributed to the development of IIT Guwahati's first Formula Student Electric Vehicle, coordinating work across subsystems and supporting overall team integration.
+I also served as Vice Captain of [IITG Racing](https://www.linkedin.com/company/iitgracing/), coordinating vehicle integration and subsystem development for IIT Guwahati’s Formula Student electric car.
