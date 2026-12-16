@@ -1,6 +1,6 @@
 ---
 title: "Design of Aerodynamic Package for Formula Student Electric Vehicle"
-excerpt: "Co-designed the aerodynamic package for an FSEV, performing rear-wing CFD optimization and independently handling nosecone composite analysis and in-house fabrication."
+excerpt: "Co-designed the aerodynamic package for an FSEV."
 collection: projects
 date: 2024-03-01
 order: 100
@@ -34,4 +34,4 @@ Part of the Formula Student Electric Vehicle (FSEV) team at IIT Guwahati, workin
 ## 4. Additional Resources
 During my time with the FSEV team, I was involved in preparing induction material for juniors covering the fundamentals of aerodynamics in Formula Student cars. Sharing it here for fellow FSAE enthusiasts getting started with aerodynamics. Hope it helps!
 
-**[Explore the course material here]([ADD_LINK_HERE](https://github.com/akaashss/aerodynamics_fsae)**
+**[Explore the course material here](https://github.com/akaashss/aerodynamics_fsae)**
