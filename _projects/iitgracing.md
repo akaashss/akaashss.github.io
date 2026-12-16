@@ -13,7 +13,7 @@ Part of the Formula Student Electric Vehicle (FSEV) team at IIT Guwahati, workin
 ## 2. My Contributions
 
 ### Rear Wing Design and Analysis
-- **CAD Design:** Designed the rear wing assembly in SolidWorks using the S1223 airfoil profile.
+- **CAD Design:** Co-designed the rear wing assembly in SolidWorks using the S1223 airfoil profile.
 - **CFD Analysis:** Performed preliminary aerodynamic simulations using Autodesk CFD, followed by detailed CFD analysis and design optimization using ANSYS Fluent.
 
 ### Front Wing Design
