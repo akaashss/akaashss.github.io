@@ -44,4 +44,4 @@ The system was modeled and evaluated using MATLAB/Simscape under representative 
 
 The complete cooling system and control architecture were modeled in Simscape.
 
-**GitHub Repository:** [View source code](https://github.com/akaashss/Motor_Cooling_System_Design) 
+<img width="927" height="287" alt="Simulink_Model" src="https://github.com/user-attachments/assets/2bd1d241-862d-46c7-bdc1-0b3e81a3715b" />
