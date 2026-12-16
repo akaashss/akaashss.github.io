@@ -4,7 +4,7 @@ excerpt: "Developed EV energy optimization and charging algorithms, integrating 
 collection: projects
 external_url: "https://github.com/akaashss/virtual-ev-challenge"
 sitemap: false
-order: 1
+order: 2
 ---
 
 Developed EV energy optimization and charging algorithms, integrating vehicle simulations, battery management, and EV–charging station communication.
