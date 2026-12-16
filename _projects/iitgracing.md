@@ -34,4 +34,4 @@ Part of the Formula Student Electric Vehicle (FSEV) team at IIT Guwahati, workin
 ## 4. Additional Resources
 During my time with the FSEV team, I was involved in preparing induction material for juniors covering the fundamentals of aerodynamics in Formula Student cars. Sharing it here for fellow FSAE enthusiasts getting started with aerodynamics. Hope it helps!
 
-**[Explore the course material here](https://github.com/akaashss/aerodynamics_fsae)**
+**[Explore the course material here](https://akaashss.github.io/aerodynamics_fsae/aerodynamics.html)**
