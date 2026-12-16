@@ -7,11 +7,9 @@ sitemap: false
 order: 7
 ---
 
-# Motor Cooling System Design
-
 ## 1. Project Context
 
-The project was carried out by a team of five, the project focused on developing a liquid cooling system for a Formula Student Electric Vehicle (FSEV) equipped with an EMRAX 208 motor and a BAMOCAR-D3 motor controller. With peak heat dissipation reaching 10 kW, the objective was to maintain component temperatures below 45°C under dynamic driving conditions while minimizing cooling system power consumption.
+The project was carried out by a team of five for Kriti'25, the project focused on developing a liquid cooling system for a Formula Student Electric Vehicle (FSEV) equipped with an EMRAX 208 motor and a BAMOCAR-D3 motor controller. With peak heat dissipation reaching 10 kW, the objective was to maintain component temperatures below 45°C under dynamic driving conditions while minimizing cooling system power consumption.
 
 ## 2. My Contributions
 
