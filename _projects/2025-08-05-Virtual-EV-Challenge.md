@@ -41,7 +41,7 @@ Contributed to the control strategy and system architecture for autonomous charg
 
 Contributed to the initial system architecture and AI-agent development for coordinating multiple EVs competing for limited charging station availability. This phase involved exploring agent-based coordination and charging resource allocation.
 
-## 3. Tools and Technologies
+## 3. Tools 
 
 - MATLAB / Simulink
 - IPG CarMaker
